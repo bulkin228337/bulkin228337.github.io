@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Сергей Бурлаков — Портфолио веб-разработчика (GitHub Pages)</title>
+  <meta name="description" content="Портфолио веб-разработчика Сергея Бурлакова: коммерческие лендинги, многостраничные интернет-магазины и онлайн-системы записи, развёрнутые на Netlify и GitHub Pages." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="dev-brand">
+        <span class="dev-monogram">СБ</span>
+        <span class="dev-name">Сергей Бурлаков</span>
+      </a>
+
+      <nav class="nav" aria-label="Навигация портфолио">
+        <a href="#projects">Проекты</a>
+        <a href="#stack">Компетенции</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+
+      <div class="header-cta">
+        <button type="button" class="lang-btn" id="langSwitch">EN</button>
+        <a href="#contact" class="btn btn-primary" style="padding:9px 16px;font-size:13px;">Обсудить задачу</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <span class="status-chip" id="statusText">Открыт к проектам и сотрудничеству</span>
+        <h1 id="heroTitle"></h1>
+        <p class="hero-sub" id="heroSub"></p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary" id="btnProjects">Смотреть живые проекты ↓</a>
+          <a href="#contact" class="btn btn-ghost" id="btnContact">Связаться со мной</a>
+        </div>
+
+        <div class="metrics-strip">
+          <div class="metric-card">
+            <strong>3 Live</strong>
+            <span>разноплановых проекта на Netlify CDN</span>
+          </div>
+          <div class="metric-card">
+            <strong>100 / 100</strong>
+            <span>адаптивность на Desktop, Tablet и Mobile</span>
+          </div>
+          <div class="metric-card">
+            <strong>E-Com &amp; Booking</strong>
+            <span>сложная клиентская логика, корзины и слоты</span>
+          </div>
+          <div class="metric-card">
+            <strong>0 мс</strong>
+            <span>мгновенный отклик интерфейса без тяжёлых сборок</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="projectsHeading">Избранные продакшн-проекты (Live на Netlify)</h2>
+        </div>
+        <div class="projects-stack" id="projectsStack"></div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Подход к разработке и стек</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3>Дизайн-системы и вёрстка</h3>
+            <p>Индивидуальная визуальная айдентика под каждую нишу бизнеса: от тёплой редакционной эстетики ресторана до кибер-интерфейса магазина электроники и quiet-luxury медицины.</p>
+          </div>
+          <div class="skill-box">
+            <h3>Интерактивная бизнес-логика</h3>
+            <p>Полноценные корзины с промокодами, многостраничная маршрутизация, конфигураторы совместимости товаров, живые календари слотов и экспорт событий `.ics`.</p>
+          </div>
+          <div class="skill-box">
+            <h3>Облачный хостинг и CI/CD</h3>
+            <p>Атомарные продакшн-деплои на Netlify с настроенными `netlify.toml`, заголовками кэширования статики и публикацией исходного кода на GitHub Pages.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2 class="section-title" style="margin-bottom:10px;">Готов разработать сайт для вашего бизнеса</h2>
+            <p style="color:var(--muted);max-width:540px;">Напишите мне на почту или посмотрите исходный код всех проектов в репозитории GitHub.</p>
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="mailto:sburlakov689@gmail.com" class="btn btn-primary">✉ sburlakov689@gmail.com</a>
+            <a href="https://github.com" id="githubProfileBtn" target="_blank" rel="noopener" class="btn btn-ghost">GitHub Профиль ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+      <span>© 2026 Сергей Бурлаков · Веб-портфолио на GitHub Pages</span>
+      <span>Все демо-проекты развёрнуты в облаке Netlify</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Live Preview Modal -->
+  <div class="preview-modal" id="previewModal">
+    <div class="preview-toolbar">
+      <strong id="previewModalTitle" style="font-size:14px;">Превью проекта</strong>
+      <div class="viewport-btns">
+        <button type="button" class="vp-btn active" data-width="100%">💻 Desktop</button>
+        <button type="button" class="vp-btn" data-width="768px">📱 Tablet 768px</button>
+        <button type="button" class="vp-btn" data-width="390px">📲 Mobile 390px</button>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <a href="#" id="previewExternalLink" target="_blank" rel="noopener" class="btn btn-primary" style="padding:7px 14px;font-size:12.5px;">В новой вкладке ↗</a>
+        <button type="button" id="closePreviewBtn" class="btn btn-ghost" style="padding:7px 12px;font-size:12.5px;">✕ Закрыть</button>
+      </div>
+    </div>
+    <div class="iframe-stage">
+      <iframe id="previewFrame" title="Live Site Preview"></iframe>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
