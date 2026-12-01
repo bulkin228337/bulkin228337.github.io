@@ -6,11 +6,11 @@
 
 ## 🌐 Живые демо-версии проектов (Netlify Production)
 
-| № | Проект | Формат и ниша | Продакшн-ссылка (Netlify) | Исходный код |
-|---|--------|---------------|---------------------------|--------------|
-| **01** | **ЗЕРНО & СОЛЬ** | Одностраничный лендинг кофейни и пекарни (HoReCa) | [zerno-sol-roastery.netlify.app](https://zerno-sol-roastery.netlify.app) | [`01-cafe-landing-source.zip`](./01-cafe-landing-source.zip) |
-| **02** | **HYPERCORE** | Многостраничный интернет-магазин ПК и комплектующих (5 страниц) | [hypercore-pc-store.netlify.app](https://hypercore-pc-store.netlify.app) | [`02-pc-store-source.zip`](./02-pc-store-source.zip) |
-| **03** | **LUMIÈRE** | Букинг-сайт для онлайн-записи к врачу-косметологу | [lumiere-cosmetology-booking.netlify.app](https://lumiere-cosmetology-booking.netlify.app) | [`03-cosmetology-booking-source.zip`](./03-cosmetology-booking-source.zip) |
+| № | Проект | Формат и ниша | Продакшн-ссылка (Netlify) |
+|---|--------|---------------|---------------------------|
+| **01** | **ЗЕРНО & СОЛЬ** | Одностраничный лендинг кофейни и пекарни (HoReCa) | [zerno-sol-roastery.netlify.app](https://zerno-sol-roastery.netlify.app) |
+| **02** | **HYPERCORE** | Многостраничный интернет-магазин ПК и комплектующих (5 страниц) | [hypercore-pc-store.netlify.app](https://hypercore-pc-store.netlify.app) |
+| **03** | **LUMIÈRE** | Букинг-сайт для онлайн-записи к врачу-косметологу | [lumiere-cosmetology-booking.netlify.app](https://lumiere-cosmetology-booking.netlify.app) |
 
 ---
 

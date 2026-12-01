@@ -467,14 +467,18 @@ button {
 
 .iframe-stage {
   flex: 1;
-  display: grid;
-  place-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  min-height: 0;
   overflow: hidden;
 }
 
 .iframe-stage iframe {
+  flex: 0 0 auto;
   height: 100%;
   width: 100%;
+  max-width: 100%;
   border: 1px solid var(--line);
   border-radius: 14px;
   background: #fff;

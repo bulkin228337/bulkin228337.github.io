@@ -20,7 +20,6 @@ const PROJECTS = [
     stack: ['HTML5', 'CSS3 Custom Design', 'Vanilla JS', 'LocalStorage State', 'Netlify CDN'],
     liveUrl: 'https://zerno-sol-roastery.netlify.app',
     domainLabel: 'zerno-sol-roastery.netlify.app',
-    sourceDir: './01-cafe-landing-source.zip',
     screenshot: './preview-cafe.jpg'
   },
   {
@@ -44,7 +43,6 @@ const PROJECTS = [
     stack: ['Multi-Page Architecture', 'URL Params Routing', 'PC Builder Engine', 'E-Commerce UX', 'Netlify'],
     liveUrl: 'https://hypercore-pc-store.netlify.app',
     domainLabel: 'hypercore-pc-store.netlify.app',
-    sourceDir: './02-pc-store-source.zip',
     screenshot: './preview-pc.jpg'
   },
   {
@@ -68,7 +66,6 @@ const PROJECTS = [
     stack: ['Smart Calendar UI', 'ICS File Generator', 'Responsive Luxury UI', 'Zero Dependencies', 'Netlify'],
     liveUrl: 'https://lumiere-cosmetology-booking.netlify.app',
     domainLabel: 'lumiere-cosmetology-booking.netlify.app',
-    sourceDir: './03-cosmetology-booking-source.zip',
     screenshot: './preview-cosmetology.jpg'
   }
 ];
@@ -84,8 +81,7 @@ const I18N = {
     btnContact: 'Связаться со мной',
     projectsHeading: 'Избранные продакшн-проекты (Live на Netlify)',
     openLive: 'Открыть сайт на Netlify ↗',
-    openPreview: 'Интерактивное превью',
-    openLocalCopy: '📦 Исходники (.zip)'
+    openPreview: 'Интерактивное превью'
   },
   en: {
     status: 'Available for freelance & frontend roles',
@@ -95,8 +91,7 @@ const I18N = {
     btnContact: 'Get in Touch',
     projectsHeading: 'Featured Production Projects (Hosted on Netlify)',
     openLive: 'Open Live on Netlify ↗',
-    openPreview: 'Interactive Preview',
-    openLocalCopy: '📦 Source (.zip)'
+    openPreview: 'Interactive Preview'
   }
 };
 
@@ -128,7 +123,7 @@ function renderPortfolio() {
             <span>https://${p.domainLabel}</span>
             <span>LIVE</span>
           </div>
-          <a href="${p.liveUrl}" target="_blank" rel="noopener">
+          <a href="${p.liveUrl}">
             <img src="${p.screenshot}" alt="${lang === 'ru' ? p.titleRu : p.titleEn}" loading="lazy" />
           </a>
         </div>
@@ -140,11 +135,10 @@ function renderPortfolio() {
           <ul class="feature-list">${features}</ul>
           <div class="stack-tags">${tags}</div>
           <div class="case-actions">
-            <a href="${p.liveUrl}" target="_blank" rel="noopener" class="btn btn-primary">${t.openLive}</a>
+            <a href="${p.liveUrl}" class="btn btn-primary">${t.openLive}</a>
             <button type="button" class="btn btn-ghost" data-preview-url="${p.liveUrl}" data-preview-title="${lang === 'ru' ? p.titleRu : p.titleEn}">
               🖥 ${t.openPreview}
             </button>
-            <a href="${p.sourceDir}" class="btn btn-ghost">${t.openLocalCopy}</a>
           </div>
         </div>
       </article>
