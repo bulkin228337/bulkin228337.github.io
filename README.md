@@ -37,4 +37,4 @@
 - **Frontend**: Семантический `HTML5`, модульный `CSS3` (Grid, Flexbox, Custom Properties, адаптив до `360px`), чистый `ES6+ JavaScript` без тяжёлых фреймворков.
 - **Инфраструктура**: `Netlify CDN` (`netlify.toml`, заголовки кэширования) и `GitHub Pages`.
 
-📫 **Связаться со мной**: [sburlakov689@gmail.com](mailto:sburlakov689@gmail.com)
+📫 **Связаться со мной**: Telegram [@Casio_batman](https://t.me/Casio_batman) · [sburlakov689@gmail.com](mailto:sburlakov689@gmail.com)
