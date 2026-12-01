@@ -1,26 +1,26 @@
 const PROJECTS = [
   {
     id: 'cafe',
-    typeRu: '01 · КОММЕРЧЕСКИЙ ЛЕНДИНГ · HORECA',
-    typeEn: '01 · COMMERCIAL LANDING PAGE · HORECA',
-    titleRu: 'ЗЕРНО & СОЛЬ — Ремесленная кофейня и пекарня',
-    titleEn: 'ZERNO & SOL — Artisan Roastery & Bakery',
-    descRu: 'Атмосферный одностраничный сайт спешелти-кофейни собственной обжарки с интерактивной фильтрацией меню, кофейным сомелье подбора зерна, корзиной предзаказа без очереди и бронированием столика.',
-    descEn: 'Editorial landing page for an artisan roastery & sourdough bistro featuring live menu filtering, an interactive coffee bean sommelier, takeaway pre-order drawer, and table reservations.',
+    typeRu: '01 · МНОГОСТРАНИЧНЫЙ САЙТ РОСТЕРИИ И БИСТРО · 4 СТРАНИЦЫ',
+    typeEn: '01 · ROASTERY & BAKERY MULTI-PAGE SITE · 4 PAGES',
+    titleRu: 'ЗЕРНО & СОЛЬ — Ростерия, пекарня на закваске и бистро',
+    titleEn: 'ZERNO & SOL — Specialty Roastery, Bakery & Bistro',
+    descRu: 'Четырёхстраничный сайт открытого обжарочного цеха и городской пекарни в хвойно-минеральной газетной эстетике: живое расписание печи, бистро-ведомость меню, подбор зерна с помолом и бронь по зонам зала.',
+    descEn: 'Four-page specialty coffee roastery and sourdough bakery site in a forest-pine & limestone broadsheet design system: live oven schedule, typographic menu ledger, bean & grind selector, and zone-based table booking.',
     featuresRu: [
-      'Фильтрация 16 позиций меню по категориям и диетическим тегам (Веган / Хит / Сезон)',
-      'Интерактивный подборщик свежеобжаренного зерна со шкалами кислотности и плотности',
-      'Предзаказ напитков и выпечки «С собой» ко времени + онлайн-бронь столика в зале'
+      '4 связанные страницы: Главная с быстрым утренним предзаказом, Меню и предзаказ, Ростерия и зерно, Зал и бронь',
+      'Живое расписание печи и ростера Loring S15 + подбор пачки зерна 250 г с выбором помола под рожок, воронку или турку',
+      'Сквозной поднос предзаказа между страницами и выбор посадочной зоны зала с сохранением активной брони'
     ],
     featuresEn: [
-      'Dynamic menu filtering across categories and dietary badges',
-      'Interactive coffee bean sommelier with flavor profile bars',
-      'Takeaway pre-order drawer and instant table booking widget'
+      '4-page site architecture: Home with quick pickup bar, Menu Ledger, Roastery & Grind Finder, and Hall Booking',
+      'Live daily oven & Loring roaster timetable plus 250g bean selector with custom grind options',
+      'Cross-page persistent takeaway tray and interactive dining zone reservation'
     ],
-    stack: ['HTML5', 'CSS3 Custom Design', 'Vanilla JS', 'LocalStorage State', 'Netlify CDN'],
+    stack: ['4-Page Site Architecture', 'Broadsheet Design System', 'Bitter & Golos Text', 'Grind & Tray State', 'Netlify CDN'],
     liveUrl: 'https://zerno-sol-roastery.netlify.app',
     domainLabel: 'zerno-sol-roastery.netlify.app',
-    screenshot: './preview-cafe.jpg'
+    screenshot: './preview-cafe.png'
   },
   {
     id: 'pcstore',
