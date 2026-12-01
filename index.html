@@ -3,63 +3,50 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Сергей Бурлаков — Портфолио веб-разработчика (GitHub Pages)</title>
-  <meta name="description" content="Портфолио веб-разработчика Сергея Бурлакова: коммерческие лендинги, многостраничные интернет-магазины и онлайн-системы записи, развёрнутые на Netlify и GitHub Pages." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
+  <title>Сергей Бурлаков — Портфолио веб-разработчика</title>
+  <meta name="description" content="Портфолио веб-разработчика Сергея Бурлакова: многостраничные сайты, интернет-магазины и онлайн-сервисы записи, развёрнутые в облаке Netlify и на GitHub Pages." />
+  <link rel="stylesheet" href="./fonts.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="header">
+  <a href="#mainContent" class="skip-link">Перейти к проектам</a>
+
+  <header class="header" id="siteHeader">
     <div class="container header-inner">
       <a href="#top" class="dev-brand">
-        <span class="dev-monogram">СБ</span>
-        <span class="dev-name">Сергей Бурлаков</span>
+        <span class="brand-mark" aria-hidden="true">СБ</span>
+        <span>Сергей Бурлаков</span>
       </a>
 
       <nav class="nav" aria-label="Навигация портфолио">
         <a href="#projects">Проекты</a>
-        <a href="#stack">Компетенции</a>
+        <a href="#stack">Подход</a>
         <a href="#contact">Контакты</a>
       </nav>
 
       <div class="header-cta">
-        <button type="button" class="lang-btn" id="langSwitch">EN</button>
-        <a href="#contact" class="btn btn-primary" style="padding:9px 16px;font-size:13px;">Обсудить задачу</a>
+        <button type="button" class="lang-btn" id="langSwitch" aria-label="Переключить язык">EN</button>
+        <a href="https://t.me/Casio_batman" class="btn btn-primary" style="min-height:40px;padding:0 16px;font-size:13.5px;">Написать в Telegram</a>
       </div>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
+  <main id="mainContent">
+    <section class="hero" id="top">
       <div class="container">
-        <span class="status-chip" id="statusText">Открыт к проектам и сотрудничеству</span>
-        <h1 id="heroTitle"></h1>
-        <p class="hero-sub" id="heroSub"></p>
-
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary" id="btnProjects">Смотреть живые проекты ↓</a>
-          <a href="#contact" class="btn btn-ghost" id="btnContact">Связаться со мной</a>
+        <div class="availability hero-enter-1">
+          <span class="avail-dot" aria-hidden="true"></span>
+          <span id="statusText">Открыт к новым проектам</span>
         </div>
 
-        <div class="metrics-strip">
-          <div class="metric-card">
-            <strong>3 Live</strong>
-            <span>разноплановых проекта на Netlify CDN</span>
-          </div>
-          <div class="metric-card">
-            <strong>100 / 100</strong>
-            <span>адаптивность на Desktop, Tablet и Mobile</span>
-          </div>
-          <div class="metric-card">
-            <strong>E-Com &amp; Booking</strong>
-            <span>сложная клиентская логика, корзины и слоты</span>
-          </div>
-          <div class="metric-card">
-            <strong>0 мс</strong>
-            <span>мгновенный отклик интерфейса без тяжёлых сборок</span>
-          </div>
+        <h1 id="heroTitle" class="hero-enter-2">Делаю быстрые сайты, магазины и сервисы записи для бизнеса</h1>
+        <p class="hero-sub hero-enter-2" id="heroSub">
+          Проектирую структуру страниц, пишу понятные тексты и собираю адаптивные интерфейсы с публикацией в облаке.
+        </p>
+
+        <div class="hero-actions hero-enter-3">
+          <a href="#projects" class="btn btn-primary" id="btnProjects">Смотреть проекты</a>
+          <a href="https://t.me/Casio_batman" class="btn btn-outline" id="btnContact">Telegram @Casio_batman</a>
         </div>
       </div>
     </section>
@@ -67,74 +54,91 @@
     <section class="section" id="projects">
       <div class="container">
         <div class="section-head">
-          <h2 class="section-title" id="projectsHeading">Избранные продакшн-проекты (Live на Netlify)</h2>
+          <div>
+            <h2 class="section-title" id="projectsHeading">Опубликованные проекты</h2>
+          </div>
+          <p class="section-sub" id="projectsSub">
+            Три разных ниши и сценария пользователя. Каждый сайт развёрнут на Netlify и доступен для проверки с любого экрана.
+          </p>
         </div>
+
         <div class="projects-stack" id="projectsStack"></div>
       </div>
     </section>
 
-    <section class="section" id="stack">
+    <section class="section section-surface" id="stack">
       <div class="container">
         <div class="section-head">
-          <h2 class="section-title">Подход к разработке и стек</h2>
+          <h2 class="section-title" id="approachHeading">Как я подхожу к задаче</h2>
         </div>
-        <div class="skills-grid">
-          <div class="skill-box">
-            <h3>Дизайн-системы и вёрстка</h3>
-            <p>Индивидуальная визуальная айдентика под каждую нишу бизнеса: от тёплой редакционной эстетики ресторана до кибер-интерфейса магазина электроники и quiet-luxury медицины.</p>
+
+        <div class="skills-grid" id="skillsGrid">
+          <div class="skill-col">
+            <h3>Архитектура под сценарий</h3>
+            <p>Перед вёрсткой прорабатываю дерево страниц, логику фильтров и путь клиента от первого экрана до заявки, чтобы посетителю не приходилось искать нужную кнопку.</p>
           </div>
-          <div class="skill-box">
-            <h3>Интерактивная бизнес-логика</h3>
-            <p>Полноценные корзины с промокодами, многостраничная маршрутизация, конфигураторы совместимости товаров, живые календари слотов и экспорт событий `.ics`.</p>
+          <div class="skill-col">
+            <h3>Своя визуальная система</h3>
+            <p>Подбираю палитру, типографику и ритм под конкретную сферу бизнеса: бистро с обжаркой кофе, магазин компьютерного железа и медицинская косметология выглядят и работают по-разному.</p>
           </div>
-          <div class="skill-box">
-            <h3>Облачный хостинг и CI/CD</h3>
-            <p>Атомарные продакшн-деплои на Netlify с настроенными `netlify.toml`, заголовками кэширования статики и публикацией исходного кода на GitHub Pages.</p>
+          <div class="skill-col">
+            <h3>Рабочий фронтенд и деплой</h3>
+            <p>Собираю быстрые интерфейсы с локальным состоянием корзин, конфигураторов и календарей записи, подключаю локальные шрифты и выкладываю на Netlify и GitHub Pages.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="contact-box">
-          <div>
-            <h2 class="section-title" style="margin-bottom:10px;">Готов разработать сайт для вашего бизнеса</h2>
-            <p style="color:var(--muted);max-width:540px;">Напишите мне в Telegram или на почту, а также загляните в мой профиль GitHub.</p>
-          </div>
-          <div style="display:flex;gap:12px;flex-wrap:wrap;">
-            <a href="https://t.me/Casio_batman" target="_blank" rel="noopener" class="btn btn-primary">✈ Telegram: @Casio_batman</a>
-            <a href="mailto:sburlakov689@gmail.com" class="btn btn-ghost">✉ sburlakov689@gmail.com</a>
-            <a href="https://github.com/bulkin228337" id="githubProfileBtn" class="btn btn-ghost">GitHub Профиль ↗</a>
-          </div>
+    <section class="contact-band" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <h2 id="contactHeading">Обсудим ваш следующий сайт</h2>
+          <p id="contactSub">Отвечаю в Telegram быстрее всего. Можно написать по новому проекту, доработке или сотрудничеству.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="https://t.me/Casio_batman" class="btn btn-primary">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+            <span>Telegram: @Casio_batman</span>
+          </a>
+          <a href="mailto:sburlakov689@gmail.com" class="btn btn-ghost-dark">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>sburlakov689@gmail.com</span>
+          </a>
+          <a href="https://github.com/bulkin228337" id="githubProfileBtn" class="btn btn-ghost-dark">GitHub</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
-      <span>© 2026 Сергей Бурлаков · Веб-портфолио на GitHub Pages</span>
-      <span>Все демо-проекты развёрнуты в облаке Netlify</span>
+  <footer class="footer" id="siteFooter">
+    <div class="container footer-inner">
+      <span>Сергей Бурлаков, 2026</span>
+      <span>Опубликовано на GitHub Pages и Netlify</span>
     </div>
   </footer>
 
   <!-- Interactive Live Preview Modal -->
-  <div class="preview-modal" id="previewModal">
+  <div class="preview-modal" id="previewModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="previewModalTitle">
     <div class="preview-toolbar">
-      <strong id="previewModalTitle" style="font-size:14px;">Превью проекта</strong>
+      <strong id="previewModalTitle" style="font-size:15px;">Превью проекта</strong>
       <div class="viewport-btns">
-        <button type="button" class="vp-btn active" data-width="100%">💻 Desktop</button>
-        <button type="button" class="vp-btn" data-width="768px">📱 Tablet 768px</button>
-        <button type="button" class="vp-btn" data-width="390px">📲 Mobile 390px</button>
+        <button type="button" class="vp-btn active" data-width="100%">Desktop</button>
+        <button type="button" class="vp-btn" data-width="768px">Tablet 768px</button>
+        <button type="button" class="vp-btn" data-width="390px">Mobile 390px</button>
       </div>
-      <div style="display:flex;gap:10px;align-items:center;">
-        <a href="#" id="previewExternalLink" class="btn btn-primary" style="padding:7px 14px;font-size:12.5px;">Открыть сайт →</a>
-        <button type="button" id="closePreviewBtn" class="btn btn-ghost" style="padding:7px 12px;font-size:12.5px;">✕ Закрыть</button>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <a href="#" id="previewExternalLink" class="btn btn-primary" style="min-height:38px;padding:0 14px;font-size:13.5px;">Открыть сайт</a>
+        <button type="button" id="closePreviewBtn" class="btn btn-outline" style="min-height:38px;padding:0 14px;font-size:13.5px;">Закрыть</button>
       </div>
     </div>
     <div class="iframe-stage">
-      <iframe id="previewFrame" title="Live Site Preview"></iframe>
+      <iframe id="previewFrame" title="Живой предпросмотр сайта"></iframe>
     </div>
   </div>
 
